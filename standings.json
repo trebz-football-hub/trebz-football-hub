@@ -1387,12 +1387,12 @@
     {
       "position": 6,
       "team": "EC Bahia",
-      "played": 36,
-      "won": 14,
+      "played": 37,
+      "won": 15,
       "draw": 12,
       "lost": 10,
-      "goalDifference": 4,
-      "points": 54
+      "goalDifference": 5,
+      "points": 57
     },
     {
       "position": 7,
@@ -1467,11 +1467,11 @@
     {
       "position": 14,
       "team": "Botafogo FR",
-      "played": 36,
+      "played": 37,
       "won": 11,
       "draw": 10,
-      "lost": 15,
-      "goalDifference": -11,
+      "lost": 16,
+      "goalDifference": -12,
       "points": 43
     },
     {
