@@ -132,6 +132,16 @@
     },
     {
       "position": 14,
+      "team": "Coventry City FC",
+      "played": 13,
+      "won": 5,
+      "draw": 0,
+      "lost": 8,
+      "goalDifference": -9,
+      "points": 15
+    },
+    {
+      "position": 15,
       "team": "Nottingham Forest FC",
       "played": 12,
       "won": 3,
@@ -141,23 +151,13 @@
       "points": 12
     },
     {
-      "position": 15,
+      "position": 16,
       "team": "Ipswich Town FC",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "draw": 3,
-      "lost": 6,
-      "goalDifference": -7,
-      "points": 12
-    },
-    {
-      "position": 16,
-      "team": "Coventry City FC",
-      "played": 12,
-      "won": 4,
-      "draw": 0,
-      "lost": 8,
-      "goalDifference": -11,
+      "lost": 7,
+      "goalDifference": -9,
       "points": 12
     },
     {
