@@ -72,6 +72,16 @@
     },
     {
       "position": 8,
+      "team": "Tottenham Hotspur FC",
+      "played": 13,
+      "won": 5,
+      "draw": 4,
+      "lost": 4,
+      "goalDifference": 3,
+      "points": 19
+    },
+    {
+      "position": 9,
       "team": "Chelsea FC",
       "played": 13,
       "won": 6,
@@ -81,7 +91,7 @@
       "points": 19
     },
     {
-      "position": 9,
+      "position": 10,
       "team": "Newcastle United FC",
       "played": 13,
       "won": 5,
@@ -91,22 +101,12 @@
       "points": 19
     },
     {
-      "position": 10,
+      "position": 11,
       "team": "Hull City AFC",
       "played": 13,
       "won": 4,
       "draw": 6,
       "lost": 3,
-      "goalDifference": 3,
-      "points": 18
-    },
-    {
-      "position": 11,
-      "team": "Tottenham Hotspur FC",
-      "played": 12,
-      "won": 5,
-      "draw": 3,
-      "lost": 4,
       "goalDifference": 3,
       "points": 18
     },
@@ -152,6 +152,16 @@
     },
     {
       "position": 16,
+      "team": "Fulham FC",
+      "played": 13,
+      "won": 2,
+      "draw": 6,
+      "lost": 5,
+      "goalDifference": -3,
+      "points": 12
+    },
+    {
+      "position": 17,
       "team": "Ipswich Town FC",
       "played": 13,
       "won": 3,
@@ -159,16 +169,6 @@
       "lost": 7,
       "goalDifference": -9,
       "points": 12
-    },
-    {
-      "position": 17,
-      "team": "Fulham FC",
-      "played": 12,
-      "won": 2,
-      "draw": 5,
-      "lost": 5,
-      "goalDifference": -3,
-      "points": 11
     },
     {
       "position": 18,
@@ -1476,7 +1476,7 @@
     },
     {
       "position": 15,
-      "team": "Gr\u00eamio FBPA",
+      "team": "Mirassol FC",
       "played": 38,
       "won": 11,
       "draw": 11,
@@ -1485,8 +1485,8 @@
       "points": 44
     },
     {
-      "position": 15,
-      "team": "Mirassol FC",
+      "position": 16,
+      "team": "Gr\u00eamio FBPA",
       "played": 38,
       "won": 11,
       "draw": 11,
