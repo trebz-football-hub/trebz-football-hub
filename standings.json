@@ -618,6 +618,16 @@
     },
     {
       "position": 6,
+      "team": "Athletic Club",
+      "played": 15,
+      "won": 6,
+      "draw": 5,
+      "lost": 4,
+      "goalDifference": 6,
+      "points": 23
+    },
+    {
+      "position": 7,
       "team": "Real Sociedad de F\u00fatbol",
       "played": 16,
       "won": 7,
@@ -627,7 +637,7 @@
       "points": 22
     },
     {
-      "position": 7,
+      "position": 8,
       "team": "Villarreal CF",
       "played": 15,
       "won": 6,
@@ -635,16 +645,6 @@
       "lost": 6,
       "goalDifference": 4,
       "points": 21
-    },
-    {
-      "position": 8,
-      "team": "Athletic Club",
-      "played": 14,
-      "won": 5,
-      "draw": 5,
-      "lost": 4,
-      "goalDifference": 4,
-      "points": 20
     },
     {
       "position": 9,
@@ -689,11 +689,11 @@
     {
       "position": 13,
       "team": "Rayo Vallecano de Madrid",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "draw": 3,
-      "lost": 6,
-      "goalDifference": -5,
+      "lost": 7,
+      "goalDifference": -7,
       "points": 18
     },
     {
