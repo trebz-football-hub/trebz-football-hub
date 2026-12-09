@@ -1539,25 +1539,35 @@
     {
       "position": 1,
       "team": "Wolverhampton Wanderers FC",
-      "played": 19,
-      "won": 11,
+      "played": 20,
+      "won": 12,
       "draw": 5,
       "lost": 3,
-      "goalDifference": 15,
-      "points": 38
+      "goalDifference": 16,
+      "points": 41
     },
     {
       "position": 2,
-      "team": "West Bromwich Albion FC",
-      "played": 19,
+      "team": "Middlesbrough FC",
+      "played": 20,
       "won": 11,
-      "draw": 5,
+      "draw": 6,
       "lost": 3,
-      "goalDifference": 13,
-      "points": 38
+      "goalDifference": 14,
+      "points": 39
     },
     {
       "position": 3,
+      "team": "West Bromwich Albion FC",
+      "played": 20,
+      "won": 11,
+      "draw": 6,
+      "lost": 3,
+      "goalDifference": 13,
+      "points": 39
+    },
+    {
+      "position": 4,
       "team": "Stoke City FC",
       "played": 19,
       "won": 12,
@@ -1567,34 +1577,24 @@
       "points": 38
     },
     {
-      "position": 4,
-      "team": "Middlesbrough FC",
-      "played": 19,
-      "won": 10,
-      "draw": 6,
-      "lost": 3,
-      "goalDifference": 12,
-      "points": 36
-    },
-    {
       "position": 5,
-      "team": "Swansea City AFC",
-      "played": 19,
-      "won": 10,
-      "draw": 3,
-      "lost": 6,
-      "goalDifference": 8,
+      "team": "Birmingham City FC",
+      "played": 20,
+      "won": 9,
+      "draw": 6,
+      "lost": 5,
+      "goalDifference": 12,
       "points": 33
     },
     {
       "position": 6,
-      "team": "Birmingham City FC",
-      "played": 19,
-      "won": 9,
-      "draw": 5,
-      "lost": 5,
-      "goalDifference": 12,
-      "points": 32
+      "team": "Swansea City AFC",
+      "played": 20,
+      "won": 10,
+      "draw": 3,
+      "lost": 7,
+      "goalDifference": 7,
+      "points": 33
     },
     {
       "position": 7,
@@ -1608,66 +1608,76 @@
     },
     {
       "position": 8,
-      "team": "Queens Park Rangers FC",
-      "played": 19,
+      "team": "Sheffield United FC",
+      "played": 20,
       "won": 7,
       "draw": 8,
-      "lost": 4,
+      "lost": 5,
       "goalDifference": 6,
       "points": 29
     },
     {
       "position": 9,
-      "team": "West Ham United FC",
-      "played": 19,
+      "team": "Queens Park Rangers FC",
+      "played": 20,
       "won": 7,
-      "draw": 7,
+      "draw": 8,
       "lost": 5,
-      "goalDifference": 14,
-      "points": 28
+      "goalDifference": 5,
+      "points": 29
     },
     {
       "position": 10,
-      "team": "Sheffield United FC",
-      "played": 19,
+      "team": "Wrexham AFC",
+      "played": 20,
       "won": 7,
-      "draw": 7,
+      "draw": 8,
       "lost": 5,
-      "goalDifference": 6,
-      "points": 28
+      "goalDifference": 2,
+      "points": 29
     },
     {
       "position": 11,
       "team": "Blackburn Rovers FC",
-      "played": 19,
+      "played": 20,
       "won": 8,
-      "draw": 4,
+      "draw": 5,
       "lost": 7,
       "goalDifference": -1,
-      "points": 28
+      "points": 29
     },
     {
       "position": 12,
-      "team": "Norwich City FC",
-      "played": 19,
-      "won": 8,
-      "draw": 3,
-      "lost": 8,
-      "goalDifference": 9,
-      "points": 27
+      "team": "West Ham United FC",
+      "played": 20,
+      "won": 7,
+      "draw": 7,
+      "lost": 6,
+      "goalDifference": 12,
+      "points": 28
     },
     {
       "position": 13,
-      "team": "Wrexham AFC",
-      "played": 19,
-      "won": 6,
-      "draw": 8,
-      "lost": 5,
-      "goalDifference": 0,
-      "points": 26
+      "team": "Norwich City FC",
+      "played": 20,
+      "won": 8,
+      "draw": 4,
+      "lost": 8,
+      "goalDifference": 9,
+      "points": 28
     },
     {
       "position": 14,
+      "team": "Bolton Wanderers FC",
+      "played": 20,
+      "won": 8,
+      "draw": 3,
+      "lost": 9,
+      "goalDifference": -6,
+      "points": 27
+    },
+    {
+      "position": 15,
       "team": "Portsmouth FC",
       "played": 19,
       "won": 7,
@@ -1677,44 +1687,34 @@
       "points": 26
     },
     {
-      "position": 15,
-      "team": "Bolton Wanderers FC",
-      "played": 19,
-      "won": 7,
-      "draw": 3,
-      "lost": 9,
-      "goalDifference": -7,
-      "points": 24
-    },
-    {
       "position": 16,
       "team": "Charlton Athletic FC",
-      "played": 19,
+      "played": 20,
       "won": 6,
       "draw": 5,
-      "lost": 8,
-      "goalDifference": -7,
+      "lost": 9,
+      "goalDifference": -9,
       "points": 23
     },
     {
       "position": 17,
       "team": "Millwall FC",
-      "played": 19,
+      "played": 20,
       "won": 6,
-      "draw": 3,
+      "draw": 4,
       "lost": 10,
       "goalDifference": -6,
-      "points": 21
+      "points": 22
     },
     {
       "position": 18,
       "team": "Cardiff City FC",
-      "played": 19,
+      "played": 20,
       "won": 5,
-      "draw": 6,
+      "draw": 7,
       "lost": 8,
       "goalDifference": -7,
-      "points": 21
+      "points": 22
     },
     {
       "position": 19,
@@ -1729,12 +1729,12 @@
     {
       "position": 20,
       "team": "Watford FC",
-      "played": 19,
+      "played": 20,
       "won": 4,
-      "draw": 4,
+      "draw": 5,
       "lost": 11,
       "goalDifference": -16,
-      "points": 16
+      "points": 17
     },
     {
       "position": 21,
