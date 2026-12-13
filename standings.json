@@ -387,12 +387,12 @@
     {
       "position": 1,
       "team": "PSV",
-      "played": 15,
+      "played": 16,
       "won": 11,
-      "draw": 2,
+      "draw": 3,
       "lost": 2,
       "goalDifference": 33,
-      "points": 35
+      "points": 36
     },
     {
       "position": 2,
@@ -537,12 +537,12 @@
     {
       "position": 16,
       "team": "Telstar 1963",
-      "played": 15,
+      "played": 16,
       "won": 2,
-      "draw": 5,
+      "draw": 6,
       "lost": 8,
       "goalDifference": -10,
-      "points": 11
+      "points": 12
     },
     {
       "position": 17,
@@ -820,16 +820,6 @@
     },
     {
       "position": 6,
-      "team": "Stade Brestois 29",
-      "played": 14,
-      "won": 6,
-      "draw": 4,
-      "lost": 4,
-      "goalDifference": 7,
-      "points": 22
-    },
-    {
-      "position": 7,
       "team": "Lille OSC",
       "played": 13,
       "won": 6,
@@ -837,6 +827,16 @@
       "lost": 3,
       "goalDifference": 5,
       "points": 22
+    },
+    {
+      "position": 7,
+      "team": "Stade Brestois 29",
+      "played": 14,
+      "won": 6,
+      "draw": 3,
+      "lost": 5,
+      "goalDifference": 6,
+      "points": 21
     },
     {
       "position": 8,
@@ -900,6 +900,16 @@
     },
     {
       "position": 14,
+      "team": "ES Troyes AC",
+      "played": 14,
+      "won": 4,
+      "draw": 2,
+      "lost": 8,
+      "goalDifference": -11,
+      "points": 14
+    },
+    {
+      "position": 15,
       "team": "RC Strasbourg Alsace",
       "played": 14,
       "won": 4,
@@ -909,7 +919,7 @@
       "points": 13
     },
     {
-      "position": 15,
+      "position": 16,
       "team": "AJ Auxerre",
       "played": 14,
       "won": 3,
@@ -917,16 +927,6 @@
       "lost": 7,
       "goalDifference": -13,
       "points": 13
-    },
-    {
-      "position": 16,
-      "team": "ES Troyes AC",
-      "played": 14,
-      "won": 3,
-      "draw": 3,
-      "lost": 8,
-      "goalDifference": -12,
-      "points": 12
     },
     {
       "position": 17,
@@ -953,22 +953,22 @@
     {
       "position": 1,
       "team": "SS Lazio",
-      "played": 14,
+      "played": 15,
       "won": 11,
-      "draw": 3,
+      "draw": 4,
       "lost": 0,
       "goalDifference": 20,
-      "points": 36
+      "points": 37
     },
     {
       "position": 2,
       "team": "AS Roma",
-      "played": 14,
+      "played": 15,
       "won": 10,
-      "draw": 3,
+      "draw": 4,
       "lost": 1,
       "goalDifference": 28,
-      "points": 33
+      "points": 34
     },
     {
       "position": 3,
@@ -1176,11 +1176,11 @@
       "position": 3,
       "team": "Sporting Clube de Portugal",
       "played": 14,
-      "won": 8,
-      "draw": 4,
+      "won": 9,
+      "draw": 3,
       "lost": 2,
-      "goalDifference": 12,
-      "points": 28
+      "goalDifference": 16,
+      "points": 30
     },
     {
       "position": 4,
@@ -1204,22 +1204,22 @@
     },
     {
       "position": 6,
-      "team": "Gil Vicente FC",
-      "played": 14,
-      "won": 6,
-      "draw": 4,
-      "lost": 4,
-      "goalDifference": 4,
-      "points": 22
-    },
-    {
-      "position": 7,
       "team": "Sporting Clube de Braga",
       "played": 13,
       "won": 6,
       "draw": 3,
       "lost": 4,
       "goalDifference": 3,
+      "points": 21
+    },
+    {
+      "position": 7,
+      "team": "Gil Vicente FC",
+      "played": 14,
+      "won": 6,
+      "draw": 3,
+      "lost": 5,
+      "goalDifference": 0,
       "points": 21
     },
     {
