@@ -22,6 +22,16 @@
     },
     {
       "position": 3,
+      "team": "Liverpool FC",
+      "played": 16,
+      "won": 8,
+      "draw": 5,
+      "lost": 3,
+      "goalDifference": 7,
+      "points": 29
+    },
+    {
+      "position": 4,
       "team": "Brighton & Hove Albion FC",
       "played": 15,
       "won": 8,
@@ -31,33 +41,23 @@
       "points": 27
     },
     {
-      "position": 4,
-      "team": "Liverpool FC",
-      "played": 15,
+      "position": 5,
+      "team": "Leeds United FC",
+      "played": 16,
       "won": 7,
-      "draw": 5,
+      "draw": 6,
       "lost": 3,
-      "goalDifference": 6,
-      "points": 26
+      "goalDifference": 10,
+      "points": 27
     },
     {
-      "position": 5,
+      "position": 6,
       "team": "Brentford FC",
       "played": 16,
       "won": 6,
       "draw": 7,
       "lost": 3,
       "goalDifference": 12,
-      "points": 25
-    },
-    {
-      "position": 6,
-      "team": "Leeds United FC",
-      "played": 16,
-      "won": 6,
-      "draw": 7,
-      "lost": 3,
-      "goalDifference": 7,
       "points": 25
     },
     {
@@ -72,16 +72,6 @@
     },
     {
       "position": 8,
-      "team": "AFC Bournemouth",
-      "played": 16,
-      "won": 7,
-      "draw": 4,
-      "lost": 5,
-      "goalDifference": 1,
-      "points": 25
-    },
-    {
-      "position": 9,
       "team": "Hull City AFC",
       "played": 16,
       "won": 6,
@@ -91,13 +81,23 @@
       "points": 24
     },
     {
-      "position": 10,
+      "position": 9,
       "team": "Chelsea FC",
       "played": 15,
       "won": 7,
       "draw": 2,
       "lost": 6,
       "goalDifference": 3,
+      "points": 23
+    },
+    {
+      "position": 10,
+      "team": "AFC Bournemouth",
+      "played": 16,
+      "won": 6,
+      "draw": 5,
+      "lost": 5,
+      "goalDifference": 0,
       "points": 23
     },
     {
@@ -113,11 +113,11 @@
     {
       "position": 12,
       "team": "Tottenham Hotspur FC",
-      "played": 15,
+      "played": 16,
       "won": 5,
       "draw": 5,
-      "lost": 5,
-      "goalDifference": 1,
+      "lost": 6,
+      "goalDifference": 0,
       "points": 20
     },
     {
@@ -132,6 +132,16 @@
     },
     {
       "position": 14,
+      "team": "Coventry City FC",
+      "played": 16,
+      "won": 5,
+      "draw": 1,
+      "lost": 10,
+      "goalDifference": -17,
+      "points": 16
+    },
+    {
+      "position": 15,
       "team": "Nottingham Forest FC",
       "played": 15,
       "won": 3,
@@ -141,24 +151,14 @@
       "points": 15
     },
     {
-      "position": 15,
-      "team": "Coventry City FC",
-      "played": 16,
-      "won": 5,
-      "draw": 0,
-      "lost": 11,
-      "goalDifference": -18,
-      "points": 15
-    },
-    {
       "position": 16,
       "team": "Fulham FC",
       "played": 16,
       "won": 2,
-      "draw": 8,
-      "lost": 6,
-      "goalDifference": -5,
-      "points": 14
+      "draw": 7,
+      "lost": 7,
+      "goalDifference": -8,
+      "points": 13
     },
     {
       "position": 17,
@@ -215,11 +215,11 @@
     {
       "position": 2,
       "team": "Borussia Dortmund",
-      "played": 13,
+      "played": 14,
       "won": 9,
       "draw": 3,
-      "lost": 1,
-      "goalDifference": 12,
+      "lost": 2,
+      "goalDifference": 10,
       "points": 30
     },
     {
@@ -245,12 +245,12 @@
     {
       "position": 5,
       "team": "RB Leipzig",
-      "played": 13,
-      "won": 7,
+      "played": 14,
+      "won": 8,
       "draw": 1,
       "lost": 5,
-      "goalDifference": 13,
-      "points": 22
+      "goalDifference": 15,
+      "points": 25
     },
     {
       "position": 6,
@@ -407,12 +407,12 @@
     {
       "position": 3,
       "team": "SC Heerenveen",
-      "played": 16,
+      "played": 17,
       "won": 10,
-      "draw": 3,
+      "draw": 4,
       "lost": 3,
       "goalDifference": 15,
-      "points": 33
+      "points": 34
     },
     {
       "position": 4,
@@ -428,11 +428,11 @@
       "position": 5,
       "team": "AZ",
       "played": 17,
-      "won": 8,
-      "draw": 4,
+      "won": 9,
+      "draw": 3,
       "lost": 5,
-      "goalDifference": 10,
-      "points": 28
+      "goalDifference": 12,
+      "points": 30
     },
     {
       "position": 6,
@@ -447,25 +447,15 @@
     {
       "position": 7,
       "team": "Fortuna Sittard",
-      "played": 16,
+      "played": 17,
       "won": 6,
       "draw": 6,
-      "lost": 4,
-      "goalDifference": -1,
+      "lost": 5,
+      "goalDifference": -2,
       "points": 24
     },
     {
       "position": 8,
-      "team": "SBV Excelsior",
-      "played": 16,
-      "won": 6,
-      "draw": 3,
-      "lost": 7,
-      "goalDifference": -9,
-      "points": 21
-    },
-    {
-      "position": 9,
       "team": "FC Groningen",
       "played": 16,
       "won": 5,
@@ -475,7 +465,7 @@
       "points": 20
     },
     {
-      "position": 10,
+      "position": 9,
       "team": "NEC",
       "played": 16,
       "won": 5,
@@ -485,13 +475,23 @@
       "points": 20
     },
     {
-      "position": 11,
+      "position": 10,
       "team": "Go Ahead Eagles",
       "played": 16,
       "won": 5,
       "draw": 5,
       "lost": 6,
       "goalDifference": -10,
+      "points": 20
+    },
+    {
+      "position": 11,
+      "team": "SBV Excelsior",
+      "played": 16,
+      "won": 6,
+      "draw": 2,
+      "lost": 8,
+      "goalDifference": -11,
       "points": 20
     },
     {
@@ -507,12 +507,12 @@
     {
       "position": 13,
       "team": "FC Utrecht",
-      "played": 16,
+      "played": 17,
       "won": 5,
-      "draw": 3,
+      "draw": 4,
       "lost": 8,
       "goalDifference": -16,
-      "points": 18
+      "points": 19
     },
     {
       "position": 14,
@@ -526,6 +526,16 @@
     },
     {
       "position": 15,
+      "team": "Sparta Rotterdam",
+      "played": 16,
+      "won": 4,
+      "draw": 4,
+      "lost": 8,
+      "goalDifference": -14,
+      "points": 16
+    },
+    {
+      "position": 16,
       "team": "Telstar 1963",
       "played": 17,
       "won": 3,
@@ -533,16 +543,6 @@
       "lost": 9,
       "goalDifference": -11,
       "points": 14
-    },
-    {
-      "position": 16,
-      "team": "Sparta Rotterdam",
-      "played": 15,
-      "won": 3,
-      "draw": 4,
-      "lost": 8,
-      "goalDifference": -15,
-      "points": 13
     },
     {
       "position": 17,
@@ -569,12 +569,12 @@
     {
       "position": 1,
       "team": "FC Barcelona",
-      "played": 17,
-      "won": 16,
+      "played": 18,
+      "won": 17,
       "draw": 0,
       "lost": 1,
-      "goalDifference": 50,
-      "points": 48
+      "goalDifference": 52,
+      "points": 51
     },
     {
       "position": 2,
@@ -618,32 +618,32 @@
     },
     {
       "position": 6,
-      "team": "Real Sociedad de F\u00fatbol",
+      "team": "Villarreal CF",
       "played": 17,
       "won": 8,
-      "draw": 1,
-      "lost": 8,
-      "goalDifference": -6,
-      "points": 25
+      "draw": 3,
+      "lost": 6,
+      "goalDifference": 8,
+      "points": 27
     },
     {
       "position": 7,
+      "team": "Real Sociedad de F\u00fatbol",
+      "played": 18,
+      "won": 8,
+      "draw": 1,
+      "lost": 9,
+      "goalDifference": -8,
+      "points": 25
+    },
+    {
+      "position": 8,
       "team": "Athletic Club",
       "played": 16,
       "won": 6,
       "draw": 6,
       "lost": 4,
       "goalDifference": 9,
-      "points": 24
-    },
-    {
-      "position": 8,
-      "team": "Villarreal CF",
-      "played": 16,
-      "won": 7,
-      "draw": 3,
-      "lost": 6,
-      "goalDifference": 6,
       "points": 24
     },
     {
@@ -689,11 +689,11 @@
     {
       "position": 13,
       "team": "CA Osasuna",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "draw": 4,
-      "lost": 7,
-      "goalDifference": -13,
+      "lost": 8,
+      "goalDifference": -15,
       "points": 19
     },
     {
@@ -973,35 +973,45 @@
     {
       "position": 3,
       "team": "AC Milan",
-      "played": 15,
+      "played": 16,
       "won": 10,
-      "draw": 4,
+      "draw": 5,
       "lost": 1,
       "goalDifference": 16,
-      "points": 34
+      "points": 35
     },
     {
       "position": 4,
       "team": "AS Roma",
-      "played": 15,
+      "played": 16,
       "won": 10,
       "draw": 3,
-      "lost": 2,
-      "goalDifference": 27,
+      "lost": 3,
+      "goalDifference": 25,
       "points": 33
     },
     {
       "position": 5,
       "team": "Como 1907",
-      "played": 15,
+      "played": 16,
       "won": 10,
-      "draw": 2,
+      "draw": 3,
       "lost": 3,
       "goalDifference": 12,
-      "points": 32
+      "points": 33
     },
     {
       "position": 6,
+      "team": "Juventus FC",
+      "played": 16,
+      "won": 8,
+      "draw": 3,
+      "lost": 5,
+      "goalDifference": 9,
+      "points": 27
+    },
+    {
+      "position": 7,
       "team": "Frosinone Calcio",
       "played": 16,
       "won": 8,
@@ -1009,16 +1019,6 @@
       "lost": 5,
       "goalDifference": 5,
       "points": 27
-    },
-    {
-      "position": 7,
-      "team": "Juventus FC",
-      "played": 15,
-      "won": 7,
-      "draw": 3,
-      "lost": 5,
-      "goalDifference": 7,
-      "points": 24
     },
     {
       "position": 8,
@@ -1194,32 +1194,32 @@
     },
     {
       "position": 5,
-      "team": "FC Arouca",
-      "played": 14,
-      "won": 6,
-      "draw": 4,
-      "lost": 4,
-      "goalDifference": 4,
-      "points": 22
+      "team": "Gil Vicente FC",
+      "played": 15,
+      "won": 7,
+      "draw": 3,
+      "lost": 5,
+      "goalDifference": 1,
+      "points": 24
     },
     {
       "position": 6,
+      "team": "FC Arouca",
+      "played": 15,
+      "won": 6,
+      "draw": 5,
+      "lost": 4,
+      "goalDifference": 4,
+      "points": 23
+    },
+    {
+      "position": 7,
       "team": "Sporting Clube de Braga",
       "played": 14,
       "won": 6,
       "draw": 3,
       "lost": 5,
       "goalDifference": 2,
-      "points": 21
-    },
-    {
-      "position": 7,
-      "team": "Gil Vicente FC",
-      "played": 14,
-      "won": 6,
-      "draw": 3,
-      "lost": 5,
-      "goalDifference": 0,
       "points": 21
     },
     {
@@ -1235,11 +1235,11 @@
     {
       "position": 9,
       "team": "FC Alverca",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "draw": 3,
-      "lost": 6,
-      "goalDifference": 1,
+      "lost": 7,
+      "goalDifference": 0,
       "points": 18
     },
     {
@@ -1305,12 +1305,12 @@
     {
       "position": 16,
       "team": "Casa Pia AC",
-      "played": 14,
+      "played": 15,
       "won": 2,
-      "draw": 4,
+      "draw": 5,
       "lost": 8,
       "goalDifference": -15,
-      "points": 10
+      "points": 11
     },
     {
       "position": 17,
@@ -1539,21 +1539,21 @@
     {
       "position": 1,
       "team": "Middlesbrough FC",
-      "played": 21,
-      "won": 12,
+      "played": 22,
+      "won": 13,
       "draw": 6,
       "lost": 3,
-      "goalDifference": 16,
-      "points": 42
+      "goalDifference": 17,
+      "points": 45
     },
     {
       "position": 2,
       "team": "Wolverhampton Wanderers FC",
-      "played": 21,
+      "played": 22,
       "won": 12,
       "draw": 6,
-      "lost": 3,
-      "goalDifference": 16,
+      "lost": 4,
+      "goalDifference": 14,
       "points": 42
     },
     {
@@ -1569,12 +1569,12 @@
     {
       "position": 4,
       "team": "Stoke City FC",
-      "played": 21,
+      "played": 22,
       "won": 13,
-      "draw": 2,
+      "draw": 3,
       "lost": 6,
       "goalDifference": 7,
-      "points": 41
+      "points": 42
     },
     {
       "position": 5,
@@ -1588,6 +1588,16 @@
     },
     {
       "position": 6,
+      "team": "Southampton FC",
+      "played": 22,
+      "won": 11,
+      "draw": 6,
+      "lost": 5,
+      "goalDifference": 13,
+      "points": 35
+    },
+    {
+      "position": 7,
       "team": "Swansea City AFC",
       "played": 22,
       "won": 10,
@@ -1597,7 +1607,7 @@
       "points": 35
     },
     {
-      "position": 7,
+      "position": 8,
       "team": "West Ham United FC",
       "played": 22,
       "won": 9,
@@ -1607,17 +1617,17 @@
       "points": 34
     },
     {
-      "position": 8,
-      "team": "Southampton FC",
-      "played": 21,
-      "won": 10,
-      "draw": 6,
-      "lost": 5,
-      "goalDifference": 12,
+      "position": 9,
+      "team": "Norwich City FC",
+      "played": 22,
+      "won": 9,
+      "draw": 5,
+      "lost": 8,
+      "goalDifference": 11,
       "points": 32
     },
     {
-      "position": 9,
+      "position": 10,
       "team": "Sheffield United FC",
       "played": 22,
       "won": 8,
@@ -1627,17 +1637,27 @@
       "points": 32
     },
     {
-      "position": 10,
+      "position": 11,
       "team": "Queens Park Rangers FC",
-      "played": 21,
+      "played": 22,
       "won": 8,
       "draw": 8,
-      "lost": 5,
-      "goalDifference": 6,
+      "lost": 6,
+      "goalDifference": 5,
       "points": 32
     },
     {
-      "position": 11,
+      "position": 12,
+      "team": "Wrexham AFC",
+      "played": 22,
+      "won": 8,
+      "draw": 8,
+      "lost": 6,
+      "goalDifference": 2,
+      "points": 32
+    },
+    {
+      "position": 13,
       "team": "Bolton Wanderers FC",
       "played": 22,
       "won": 9,
@@ -1647,43 +1667,23 @@
       "points": 30
     },
     {
-      "position": 12,
-      "team": "Norwich City FC",
-      "played": 21,
-      "won": 8,
-      "draw": 5,
-      "lost": 8,
-      "goalDifference": 9,
-      "points": 29
-    },
-    {
-      "position": 13,
-      "team": "Wrexham AFC",
-      "played": 21,
-      "won": 7,
-      "draw": 8,
-      "lost": 6,
-      "goalDifference": 1,
-      "points": 29
-    },
-    {
       "position": 14,
       "team": "Portsmouth FC",
-      "played": 21,
+      "played": 22,
       "won": 8,
       "draw": 5,
-      "lost": 8,
-      "goalDifference": 0,
+      "lost": 9,
+      "goalDifference": -1,
       "points": 29
     },
     {
       "position": 15,
       "team": "Blackburn Rovers FC",
-      "played": 21,
+      "played": 22,
       "won": 8,
       "draw": 5,
-      "lost": 8,
-      "goalDifference": -2,
+      "lost": 9,
+      "goalDifference": -3,
       "points": 29
     },
     {
@@ -1719,12 +1719,12 @@
     {
       "position": 19,
       "team": "Lincoln City FC",
-      "played": 21,
+      "played": 22,
       "won": 5,
-      "draw": 5,
+      "draw": 6,
       "lost": 11,
       "goalDifference": -15,
-      "points": 20
+      "points": 21
     },
     {
       "position": 20,
@@ -1738,6 +1738,16 @@
     },
     {
       "position": 21,
+      "team": "Derby County FC",
+      "played": 22,
+      "won": 4,
+      "draw": 7,
+      "lost": 11,
+      "goalDifference": -17,
+      "points": 19
+    },
+    {
+      "position": 22,
       "team": "Bristol City FC",
       "played": 22,
       "won": 5,
@@ -1747,24 +1757,14 @@
       "points": 19
     },
     {
-      "position": 22,
-      "team": "Derby County FC",
-      "played": 21,
-      "won": 4,
-      "draw": 6,
-      "lost": 11,
-      "goalDifference": -17,
-      "points": 18
-    },
-    {
       "position": 23,
       "team": "Burnley FC",
-      "played": 21,
+      "played": 22,
       "won": 2,
-      "draw": 10,
+      "draw": 11,
       "lost": 9,
       "goalDifference": -13,
-      "points": 16
+      "points": 17
     },
     {
       "position": 24,
