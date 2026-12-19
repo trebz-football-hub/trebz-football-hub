@@ -1558,6 +1558,16 @@
     },
     {
       "position": 3,
+      "team": "West Bromwich Albion FC",
+      "played": 22,
+      "won": 12,
+      "draw": 6,
+      "lost": 4,
+      "goalDifference": 14,
+      "points": 42
+    },
+    {
+      "position": 4,
       "team": "Stoke City FC",
       "played": 21,
       "won": 13,
@@ -1565,16 +1575,6 @@
       "lost": 6,
       "goalDifference": 7,
       "points": 41
-    },
-    {
-      "position": 4,
-      "team": "West Bromwich Albion FC",
-      "played": 21,
-      "won": 11,
-      "draw": 6,
-      "lost": 4,
-      "goalDifference": 12,
-      "points": 39
     },
     {
       "position": 5,
@@ -1609,11 +1609,11 @@
     {
       "position": 8,
       "team": "Sheffield United FC",
-      "played": 21,
+      "played": 22,
       "won": 8,
       "draw": 8,
-      "lost": 5,
-      "goalDifference": 9,
+      "lost": 6,
+      "goalDifference": 7,
       "points": 32
     },
     {
