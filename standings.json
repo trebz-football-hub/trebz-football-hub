@@ -284,22 +284,22 @@
     },
     {
       "position": 9,
+      "team": "TSG 1899 Hoffenheim",
+      "played": 14,
+      "won": 6,
+      "draw": 1,
+      "lost": 7,
+      "goalDifference": 0,
+      "points": 19
+    },
+    {
+      "position": 9,
       "team": "SV Werder Bremen",
       "played": 14,
       "won": 5,
       "draw": 4,
       "lost": 5,
       "goalDifference": 0,
-      "points": 19
-    },
-    {
-      "position": 10,
-      "team": "TSG 1899 Hoffenheim",
-      "played": 14,
-      "won": 6,
-      "draw": 1,
-      "lost": 7,
-      "goalDifference": -3,
       "points": 19
     },
     {
@@ -355,12 +355,12 @@
     {
       "position": 16,
       "team": "FC Schalke 04",
-      "played": 13,
-      "won": 2,
+      "played": 14,
+      "won": 3,
       "draw": 4,
       "lost": 7,
-      "goalDifference": -12,
-      "points": 10
+      "goalDifference": -11,
+      "points": 13
     },
     {
       "position": 17,
@@ -369,17 +369,17 @@
       "won": 1,
       "draw": 4,
       "lost": 9,
-      "goalDifference": -22,
+      "goalDifference": -25,
       "points": 7
     },
     {
       "position": 18,
       "team": "Borussia M\u00f6nchengladbach",
-      "played": 13,
+      "played": 14,
       "won": 1,
       "draw": 3,
-      "lost": 9,
-      "goalDifference": -16,
+      "lost": 10,
+      "goalDifference": -17,
       "points": 6
     }
   ],
@@ -387,12 +387,12 @@
     {
       "position": 1,
       "team": "PSV",
-      "played": 16,
-      "won": 12,
+      "played": 17,
+      "won": 13,
       "draw": 2,
       "lost": 2,
-      "goalDifference": 36,
-      "points": 38
+      "goalDifference": 37,
+      "points": 41
     },
     {
       "position": 2,
@@ -517,11 +517,11 @@
     {
       "position": 14,
       "team": "PEC Zwolle",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "draw": 5,
-      "lost": 7,
-      "goalDifference": -11,
+      "lost": 8,
+      "goalDifference": -12,
       "points": 17
     },
     {
@@ -579,12 +579,12 @@
     {
       "position": 2,
       "team": "Real Madrid CF",
-      "played": 17,
-      "won": 13,
+      "played": 18,
+      "won": 14,
       "draw": 1,
       "lost": 3,
-      "goalDifference": 30,
-      "points": 40
+      "goalDifference": 31,
+      "points": 43
     },
     {
       "position": 3,
@@ -593,7 +593,7 @@
       "won": 12,
       "draw": 2,
       "lost": 4,
-      "goalDifference": 16,
+      "goalDifference": 17,
       "points": 38
     },
     {
@@ -648,22 +648,22 @@
     },
     {
       "position": 9,
+      "team": "Deportivo Alav\u00e9s",
+      "played": 17,
+      "won": 6,
+      "draw": 6,
+      "lost": 5,
+      "goalDifference": 3,
+      "points": 24
+    },
+    {
+      "position": 10,
       "team": "RCD Espanyol de Barcelona",
       "played": 17,
       "won": 5,
       "draw": 6,
       "lost": 6,
       "goalDifference": 2,
-      "points": 21
-    },
-    {
-      "position": 10,
-      "team": "Deportivo Alav\u00e9s",
-      "played": 16,
-      "won": 5,
-      "draw": 6,
-      "lost": 5,
-      "goalDifference": 1,
       "points": 21
     },
     {
@@ -689,11 +689,11 @@
     {
       "position": 13,
       "team": "RC Deportivo La Coru\u00f1a",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "draw": 7,
-      "lost": 5,
-      "goalDifference": -4,
+      "lost": 6,
+      "goalDifference": -5,
       "points": 19
     },
     {
@@ -718,42 +718,42 @@
     },
     {
       "position": 16,
+      "team": "Getafe CF",
+      "played": 17,
+      "won": 4,
+      "draw": 4,
+      "lost": 9,
+      "goalDifference": -17,
+      "points": 16
+    },
+    {
+      "position": 17,
       "team": "RC Celta de Vigo",
       "played": 17,
       "won": 2,
       "draw": 8,
       "lost": 7,
-      "goalDifference": -6,
+      "goalDifference": -7,
       "points": 14
     },
     {
-      "position": 17,
+      "position": 18,
       "team": "Levante UD",
-      "played": 16,
+      "played": 17,
       "won": 2,
       "draw": 7,
-      "lost": 7,
-      "goalDifference": -8,
-      "points": 13
-    },
-    {
-      "position": 18,
-      "team": "Getafe CF",
-      "played": 16,
-      "won": 3,
-      "draw": 4,
-      "lost": 9,
-      "goalDifference": -18,
+      "lost": 8,
+      "goalDifference": -9,
       "points": 13
     },
     {
       "position": 19,
       "team": "Elche CF",
-      "played": 16,
+      "played": 17,
       "won": 2,
       "draw": 6,
-      "lost": 8,
-      "goalDifference": -9,
+      "lost": 9,
+      "goalDifference": -11,
       "points": 12
     },
     {
@@ -1032,23 +1032,23 @@
     },
     {
       "position": 9,
-      "team": "Atalanta BC",
-      "played": 15,
+      "team": "SSC Napoli",
+      "played": 16,
       "won": 6,
-      "draw": 4,
+      "draw": 5,
       "lost": 5,
-      "goalDifference": 1,
-      "points": 22
+      "goalDifference": 5,
+      "points": 23
     },
     {
       "position": 10,
-      "team": "SSC Napoli",
-      "played": 15,
-      "won": 5,
-      "draw": 5,
-      "lost": 5,
-      "goalDifference": 4,
-      "points": 20
+      "team": "Atalanta BC",
+      "played": 16,
+      "won": 6,
+      "draw": 4,
+      "lost": 6,
+      "goalDifference": 0,
+      "points": 22
     },
     {
       "position": 11,
@@ -1072,22 +1072,22 @@
     },
     {
       "position": 13,
-      "team": "Genoa CFC",
-      "played": 15,
-      "won": 5,
-      "draw": 2,
-      "lost": 8,
-      "goalDifference": -10,
-      "points": 17
-    },
-    {
-      "position": 14,
       "team": "Cagliari Calcio",
       "played": 16,
       "won": 5,
       "draw": 2,
       "lost": 9,
       "goalDifference": -11,
+      "points": 17
+    },
+    {
+      "position": 14,
+      "team": "Genoa CFC",
+      "played": 16,
+      "won": 5,
+      "draw": 2,
+      "lost": 9,
+      "goalDifference": -12,
       "points": 17
     },
     {
@@ -1122,6 +1122,16 @@
     },
     {
       "position": 18,
+      "team": "Udinese Calcio",
+      "played": 16,
+      "won": 3,
+      "draw": 3,
+      "lost": 10,
+      "goalDifference": -15,
+      "points": 12
+    },
+    {
+      "position": 19,
       "team": "Venezia FC",
       "played": 16,
       "won": 3,
@@ -1131,7 +1141,7 @@
       "points": 11
     },
     {
-      "position": 19,
+      "position": 20,
       "team": "Parma Calcio 1913",
       "played": 16,
       "won": 3,
@@ -1139,16 +1149,6 @@
       "lost": 11,
       "goalDifference": -18,
       "points": 11
-    },
-    {
-      "position": 20,
-      "team": "Udinese Calcio",
-      "played": 15,
-      "won": 2,
-      "draw": 3,
-      "lost": 10,
-      "goalDifference": -17,
-      "points": 9
     }
   ],
   "primeira-liga": [
@@ -1185,12 +1185,12 @@
     {
       "position": 4,
       "team": "CD Santa Clara",
-      "played": 14,
+      "played": 15,
       "won": 7,
-      "draw": 4,
+      "draw": 5,
       "lost": 3,
       "goalDifference": 8,
-      "points": 25
+      "points": 26
     },
     {
       "position": 5,
@@ -1244,16 +1244,6 @@
     },
     {
       "position": 10,
-      "team": "Moreirense FC",
-      "played": 15,
-      "won": 5,
-      "draw": 3,
-      "lost": 7,
-      "goalDifference": -8,
-      "points": 18
-    },
-    {
-      "position": 11,
       "team": "FC Famalic\u00e3o",
       "played": 14,
       "won": 4,
@@ -1263,34 +1253,44 @@
       "points": 17
     },
     {
-      "position": 12,
+      "position": 11,
       "team": "CD Nacional",
       "played": 15,
       "won": 5,
-      "draw": 1,
-      "lost": 9,
-      "goalDifference": -11,
+      "draw": 2,
+      "lost": 8,
+      "goalDifference": -10,
+      "points": 17
+    },
+    {
+      "position": 12,
+      "team": "Moreirense FC",
+      "played": 15,
+      "won": 4,
+      "draw": 4,
+      "lost": 7,
+      "goalDifference": -9,
       "points": 16
     },
     {
       "position": 13,
       "team": "Vit\u00f3ria SC",
-      "played": 14,
+      "played": 15,
       "won": 3,
-      "draw": 5,
+      "draw": 6,
       "lost": 6,
       "goalDifference": 0,
-      "points": 14
+      "points": 15
     },
     {
       "position": 14,
       "team": "CF Estrela da Amadora",
-      "played": 14,
+      "played": 15,
       "won": 3,
-      "draw": 5,
+      "draw": 6,
       "lost": 6,
       "goalDifference": -5,
-      "points": 14
+      "points": 15
     },
     {
       "position": 15,
@@ -1315,12 +1315,12 @@
     {
       "position": 17,
       "team": "CS Mar\u00edtimo",
-      "played": 13,
+      "played": 14,
       "won": 2,
-      "draw": 2,
+      "draw": 3,
       "lost": 9,
       "goalDifference": -15,
-      "points": 8
+      "points": 9
     },
     {
       "position": 18,
