@@ -456,22 +456,22 @@
     },
     {
       "position": 8,
+      "team": "NEC",
+      "played": 17,
+      "won": 5,
+      "draw": 6,
+      "lost": 6,
+      "goalDifference": -1,
+      "points": 21
+    },
+    {
+      "position": 9,
       "team": "FC Groningen",
       "played": 16,
       "won": 5,
       "draw": 5,
       "lost": 6,
       "goalDifference": 0,
-      "points": 20
-    },
-    {
-      "position": 9,
-      "team": "NEC",
-      "played": 16,
-      "won": 5,
-      "draw": 5,
-      "lost": 6,
-      "goalDifference": -1,
       "points": 20
     },
     {
@@ -547,12 +547,12 @@
     {
       "position": 17,
       "team": "ADO Den Haag",
-      "played": 15,
+      "played": 16,
       "won": 2,
-      "draw": 4,
+      "draw": 5,
       "lost": 9,
       "goalDifference": -13,
-      "points": 10
+      "points": 11
     },
     {
       "position": 18,
@@ -1023,12 +1023,12 @@
     {
       "position": 8,
       "team": "Bologna FC 1909",
-      "played": 15,
+      "played": 16,
       "won": 6,
-      "draw": 4,
+      "draw": 5,
       "lost": 5,
       "goalDifference": 2,
-      "points": 22
+      "points": 23
     },
     {
       "position": 9,
@@ -1102,6 +1102,16 @@
     },
     {
       "position": 16,
+      "team": "ACF Fiorentina",
+      "played": 16,
+      "won": 3,
+      "draw": 4,
+      "lost": 9,
+      "goalDifference": -11,
+      "points": 13
+    },
+    {
+      "position": 17,
       "team": "US Lecce",
       "played": 16,
       "won": 4,
@@ -1109,16 +1119,6 @@
       "lost": 11,
       "goalDifference": -18,
       "points": 13
-    },
-    {
-      "position": 17,
-      "team": "ACF Fiorentina",
-      "played": 15,
-      "won": 3,
-      "draw": 3,
-      "lost": 9,
-      "goalDifference": -11,
-      "points": 12
     },
     {
       "position": 18,
