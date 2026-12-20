@@ -573,7 +573,7 @@
       "won": 17,
       "draw": 0,
       "lost": 1,
-      "goalDifference": 52,
+      "goalDifference": 53,
       "points": 51
     },
     {
@@ -633,7 +633,7 @@
       "won": 8,
       "draw": 1,
       "lost": 9,
-      "goalDifference": -8,
+      "goalDifference": -9,
       "points": 25
     },
     {
@@ -987,7 +987,7 @@
       "won": 10,
       "draw": 3,
       "lost": 3,
-      "goalDifference": 25,
+      "goalDifference": 24,
       "points": 33
     },
     {
@@ -1007,7 +1007,7 @@
       "won": 8,
       "draw": 3,
       "lost": 5,
-      "goalDifference": 9,
+      "goalDifference": 10,
       "points": 27
     },
     {
