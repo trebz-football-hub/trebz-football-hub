@@ -62,6 +62,16 @@
     },
     {
       "position": 7,
+      "team": "Aston Villa FC",
+      "played": 16,
+      "won": 6,
+      "draw": 7,
+      "lost": 3,
+      "goalDifference": 6,
+      "points": 25
+    },
+    {
+      "position": 8,
       "team": "Newcastle United FC",
       "played": 16,
       "won": 7,
@@ -71,7 +81,7 @@
       "points": 25
     },
     {
-      "position": 8,
+      "position": 9,
       "team": "Hull City AFC",
       "played": 16,
       "won": 6,
@@ -81,17 +91,17 @@
       "points": 24
     },
     {
-      "position": 9,
+      "position": 10,
       "team": "Chelsea FC",
-      "played": 15,
+      "played": 16,
       "won": 7,
       "draw": 2,
-      "lost": 6,
-      "goalDifference": 3,
+      "lost": 7,
+      "goalDifference": 1,
       "points": 23
     },
     {
-      "position": 10,
+      "position": 11,
       "team": "AFC Bournemouth",
       "played": 16,
       "won": 6,
@@ -99,16 +109,6 @@
       "lost": 5,
       "goalDifference": 0,
       "points": 23
-    },
-    {
-      "position": 11,
-      "team": "Aston Villa FC",
-      "played": 15,
-      "won": 5,
-      "draw": 7,
-      "lost": 3,
-      "goalDifference": 4,
-      "points": 22
     },
     {
       "position": 12,
@@ -599,11 +599,11 @@
     {
       "position": 4,
       "team": "Real Betis Balompi\u00e9",
-      "played": 16,
+      "played": 17,
       "won": 9,
       "draw": 4,
-      "lost": 3,
-      "goalDifference": 5,
+      "lost": 4,
+      "goalDifference": 4,
       "points": 31
     },
     {
@@ -618,6 +618,16 @@
     },
     {
       "position": 6,
+      "team": "Athletic Club",
+      "played": 17,
+      "won": 7,
+      "draw": 6,
+      "lost": 4,
+      "goalDifference": 10,
+      "points": 27
+    },
+    {
+      "position": 7,
       "team": "Villarreal CF",
       "played": 17,
       "won": 8,
@@ -627,7 +637,7 @@
       "points": 27
     },
     {
-      "position": 7,
+      "position": 8,
       "team": "Real Sociedad de F\u00fatbol",
       "played": 18,
       "won": 8,
@@ -635,16 +645,6 @@
       "lost": 9,
       "goalDifference": -9,
       "points": 25
-    },
-    {
-      "position": 8,
-      "team": "Athletic Club",
-      "played": 16,
-      "won": 6,
-      "draw": 6,
-      "lost": 4,
-      "goalDifference": 9,
-      "points": 24
     },
     {
       "position": 9,
@@ -1155,22 +1155,22 @@
     {
       "position": 1,
       "team": "FC Porto",
-      "played": 14,
-      "won": 13,
+      "played": 15,
+      "won": 14,
       "draw": 1,
       "lost": 0,
-      "goalDifference": 25,
-      "points": 40
+      "goalDifference": 26,
+      "points": 43
     },
     {
       "position": 2,
       "team": "Sport Lisboa e Benfica",
-      "played": 14,
-      "won": 12,
+      "played": 15,
+      "won": 13,
       "draw": 1,
       "lost": 1,
-      "goalDifference": 29,
-      "points": 37
+      "goalDifference": 32,
+      "points": 40
     },
     {
       "position": 3,
@@ -1245,11 +1245,11 @@
     {
       "position": 10,
       "team": "FC Famalic\u00e3o",
-      "played": 14,
+      "played": 15,
       "won": 4,
       "draw": 5,
-      "lost": 5,
-      "goalDifference": -1,
+      "lost": 6,
+      "goalDifference": -2,
       "points": 17
     },
     {
@@ -1295,11 +1295,11 @@
     {
       "position": 15,
       "team": "Rio Ave FC",
-      "played": 14,
+      "played": 15,
       "won": 3,
       "draw": 3,
-      "lost": 8,
-      "goalDifference": -14,
+      "lost": 9,
+      "goalDifference": -17,
       "points": 12
     },
     {
