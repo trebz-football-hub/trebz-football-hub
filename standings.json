@@ -1175,12 +1175,12 @@
     {
       "position": 3,
       "team": "Sporting Clube de Portugal",
-      "played": 14,
-      "won": 9,
+      "played": 15,
+      "won": 10,
       "draw": 3,
       "lost": 2,
-      "goalDifference": 16,
-      "points": 30
+      "goalDifference": 18,
+      "points": 33
     },
     {
       "position": 4,
@@ -1194,6 +1194,16 @@
     },
     {
       "position": 5,
+      "team": "Sporting Clube de Braga",
+      "played": 15,
+      "won": 7,
+      "draw": 3,
+      "lost": 5,
+      "goalDifference": 3,
+      "points": 24
+    },
+    {
+      "position": 6,
       "team": "Gil Vicente FC",
       "played": 15,
       "won": 7,
@@ -1203,7 +1213,7 @@
       "points": 24
     },
     {
-      "position": 6,
+      "position": 7,
       "team": "FC Arouca",
       "played": 15,
       "won": 6,
@@ -1213,23 +1223,13 @@
       "points": 23
     },
     {
-      "position": 7,
-      "team": "Sporting Clube de Braga",
-      "played": 14,
-      "won": 6,
-      "draw": 3,
-      "lost": 5,
-      "goalDifference": 2,
-      "points": 21
-    },
-    {
       "position": 8,
       "team": "Acad\u00e9mico de Viseu FC",
-      "played": 14,
+      "played": 15,
       "won": 6,
       "draw": 3,
-      "lost": 5,
-      "goalDifference": -1,
+      "lost": 6,
+      "goalDifference": -2,
       "points": 21
     },
     {
@@ -1325,11 +1325,11 @@
     {
       "position": 18,
       "team": "GD Estoril Praia",
-      "played": 13,
+      "played": 14,
       "won": 1,
       "draw": 3,
-      "lost": 9,
-      "goalDifference": -15,
+      "lost": 10,
+      "goalDifference": -17,
       "points": 6
     }
   ],
