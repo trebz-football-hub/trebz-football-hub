@@ -1559,11 +1559,11 @@
     {
       "position": 3,
       "team": "Wolverhampton Wanderers FC",
-      "played": 24,
+      "played": 25,
       "won": 12,
       "draw": 8,
-      "lost": 4,
-      "goalDifference": 14,
+      "lost": 5,
+      "goalDifference": 12,
       "points": 44
     },
     {
@@ -1658,6 +1658,16 @@
     },
     {
       "position": 13,
+      "team": "Millwall FC",
+      "played": 25,
+      "won": 9,
+      "draw": 6,
+      "lost": 10,
+      "goalDifference": -1,
+      "points": 33
+    },
+    {
+      "position": 14,
       "team": "Bolton Wanderers FC",
       "played": 24,
       "won": 10,
@@ -1667,7 +1677,7 @@
       "points": 33
     },
     {
-      "position": 14,
+      "position": 15,
       "team": "Blackburn Rovers FC",
       "played": 24,
       "won": 9,
@@ -1677,7 +1687,7 @@
       "points": 32
     },
     {
-      "position": 15,
+      "position": 16,
       "team": "Cardiff City FC",
       "played": 24,
       "won": 8,
@@ -1685,16 +1695,6 @@
       "lost": 9,
       "goalDifference": -1,
       "points": 31
-    },
-    {
-      "position": 16,
-      "team": "Millwall FC",
-      "played": 24,
-      "won": 8,
-      "draw": 6,
-      "lost": 10,
-      "goalDifference": -3,
-      "points": 30
     },
     {
       "position": 17,
